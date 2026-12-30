@@ -1,6 +1,6 @@
 # Project Infinity
 
-*Each summit reveals another summit.*
+*Each summit reveals another climb.*
 
 A lifelong learning journey.
 
